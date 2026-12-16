@@ -1,0 +1,9 @@
+
+---
+
+### 📦 Step 2: Zip It
+
+Now that all files are created, zip the folder for GitHub upload:
+
+```bash
+zip -r fb-report-tool.zip fb-report-tool
